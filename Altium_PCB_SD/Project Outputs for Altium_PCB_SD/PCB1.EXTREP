@@ -1,20 +1,15 @@
 ------------------------------------------------------------------------------------------
-Gerber File Extension Report For: PCB1.GBR   22/10/2026  04:05:27
+Gerber File Extension Report For: PCB1.GBR   01/12/2026  15:11:01
 ------------------------------------------------------------------------------------------
 
 
 ------------------------------------------------------------------------------------------
 Layer Extension     Layer Description                      
 ------------------------------------------------------------------------------------------
-.GTL                Top Layer                               
-.GPB                Bottom Pad Master                       
-.GPT                Top Pad Master                          
-.GTS                Top Solder                              
-.GTP                Top Paste                               
-.GKO                Keep-Out Layer                          
-.GM1                Mechanical 1                            
-.GM13               Mechanical 13                           
-.GM15               Mechanical 15                           
-.GM                 Profile                                 
-.GBR2               Plated through-hole drill file          
+.gbr                Top Layer                               
+.gbr                Top Solder                              
+.gbr                Top Paste                               
+.gbr                Profile                                 
+.gbr                Non-plated through-hole drill file      
+.gbr                Plated through-hole drill file          
 ------------------------------------------------------------------------------------------

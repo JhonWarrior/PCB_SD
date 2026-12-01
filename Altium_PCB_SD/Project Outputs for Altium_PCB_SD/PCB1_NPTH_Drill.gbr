@@ -1,13 +1,13 @@
 %TF.GenerationSoftware,Altium Limited,Altium Designer,26.10.1 (5)*%
-G04 Layer_Color=16711935*
+G04 Layer_Color=0*
 G04 Board_Origin=0|0*
 %FSLAX45Y45*%
 %MOMM*%
-%TF.SameCoordinates,32236FE3-6550-40AF-B152-B195881BBD51*%
+%TF.SameCoordinates,8F1A4231-3D94-4FD2-9367-114E6BC6AB58*%
 %TF.FilePolarity,Positive*%
-%TF.FileFunction,Keep-out,Top*%
+%TF.FileFunction,NonPlated,1,1,NPTH,Drill*%
 %TF.Part,Single*%
 G01*
 G75*
-%TF.MD5,ca0f5bde1d7add06913637f776d09de0*%
+%TF.MD5,d94d81e0a1a7ef51072fe74c5c768fdf*%
 M02*
